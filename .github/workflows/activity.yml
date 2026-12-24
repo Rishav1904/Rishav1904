@@ -1,0 +1,57 @@
+name: Profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 17 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/activity.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Draw contribution calendar and publish only to the activity branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api graphql -f query='{user(login:"Rishav1904"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount weekday}}}}}}' > data.json
+          python3 - <<'PY'
+          import json
+          weeks=json.load(open('data.json'))['data']['user']['contributionsCollection']['contributionCalendar']['weeks'][-52:]
+          days=[(i,d['weekday'],d['contributionCount']) for i,w in enumerate(weeks) for d in w['contributionDays']]
+          assert len(days)>350
+          total=sum(v for x,y,v in days)
+          active=sum(v>0 for x,y,v in days)
+          best=streak=0
+          for x,y,v in days:
+              streak=streak+1 if v else 0
+              best=max(streak,best)
+          svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" width="960" height="212">','<rect width="960" height="212" rx="16" fill="#0c1b32"/>']
+          for i,label in enumerate([f'{total} contributions',f'{active} active days',f'Best streak · {best} days']):
+              svg.append(f'<text x="{25+i*311}" y="38" fill="#dbebff" font-family="sans-serif" font-size="21">{label}</text>')
+          path=[]
+          for x,y,v in days:
+              a,b=28+x*17.7,64+y*18
+              color=['#233952','#14676f','#128e89','#21c9ae','#72f6cf'][sum(v>=k for k in [1,3,6,10])]
+              svg.append(f'<rect x="{a}" y="{b}" width="14" height="14" rx="3" fill="{color}"/>')
+              if v: path.append(f'{a+7},{b+7}')
+          if len(path)>1:
+              for i in reversed(range(7)):
+                  svg.append(f'<circle r="{7-i*.55}" fill="#ffce73" opacity="{1-i*.1}"><animateMotion dur="24s" repeatCount="indefinite" begin="-{24-i*.1}s" path="M{" L".join(path)}"/></circle>')
+          open('activity.svg','w').write(''.join(svg)+'</svg>')
+          PY
+          git init -q -b activity
+          gh auth setup-git
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code origin refs/heads/activity; then
+            git fetch --depth=1 origin activity
+            git reset --mixed FETCH_HEAD
+          fi
+          git add activity.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Refresh contribution calendar'
+          git push origin HEAD:activity
