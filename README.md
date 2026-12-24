@@ -1,27 +1,38 @@
-# Hi, I'm Rishav Agrawal
+<img src="./assets/profile.svg" width="100%" alt="Rishav Agrawal — Backend systems and developer tools">
 
-I build backend systems and developer tools. My projects explore questions like **how do you trace a failing API?** and **what happens when two clients update the same key?**
+<p align="center">
+  <strong>Information Science &amp; Engineering · NIE · Class of 2027</strong><br>
+  Open to backend and full-stack software engineering internships
+</p>
 
-I'm studying Information Science and Engineering at **NIE (Class of 2027)** and looking for **backend and full-stack engineering internships**.
+<p align="center">
+  <a href="https://github.com/Rishav1904/APIwatch">APIWatch</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Rishav1904/redis-compatible-in-memory-database">Java database</a> &nbsp; · &nbsp;
+  <a href="https://intervai-51bp.onrender.com">Try IntervAI ↗</a>
+</p>
 
-## Selected work
+## What I build
 
-### [APIWatch](https://github.com/Rishav1904/APIwatch) · API monitoring and incident diagnosis
+I like following a request all the way through a system, from the bytes arriving over TCP to the alert a developer sees when something breaks.
 
-A single outage can trigger dozens of failed checks. I built APIWatch to group those failures into incidents, track latency and uptime, and use past incidents and documentation to suggest likely causes.
+### [APIWatch](https://github.com/Rishav1904/APIwatch)  ·  API monitoring
+
+**How do you turn dozens of failed checks into one useful alert?** I built APIWatch to group related failures into incidents and pull in relevant documentation and past incidents to suggest likely causes.
 
 `Node.js` `MySQL` `ChromaDB` `LangChain.js` `React`
 
-### [Redis-compatible database](https://github.com/Rishav1904/redis-compatible-in-memory-database) · Systems programming
+### [Redis-compatible database](https://github.com/Rishav1904/redis-compatible-in-memory-database)  ·  Systems programming
 
-I built an in-memory key-value server from scratch in Java. It parses Redis commands over TCP, handles concurrent clients and expires keys when their time runs out.
+**What happens after a client sends `SET`?** I built a server from scratch in Java that parses Redis commands over TCP, serves multiple clients concurrently and removes expired keys.
 
-`Java` `TCP sockets` `Multithreading` `RESP`
+`Java` `TCP sockets` `RESP` `Multithreading`
 
-### [IntervAI](https://github.com/Rishav1904/IntervAI) · Collaborative coding interviews
+### [IntervAI](https://github.com/Rishav1904/IntervAI)  ·  Collaborative coding
 
-Our team built a platform where interviewers and candidates can work in the same editor and run code against test cases. I worked on interview settings, including how language restrictions carry through from setup to code submission.
+**How do you enforce interview rules in a shared editor?** Our team built a real-time coding platform. I worked on carrying the interviewer's language choices through to server-side checks when candidates run or submit code.
 
 `React` `Node.js` `MongoDB` `Judge0`
 
-[Try IntervAI](https://intervai-51bp.onrender.com) · [Browse all repositories](https://github.com/Rishav1904?tab=repositories)
+---
+
+[Explore all my repositories →](https://github.com/Rishav1904?tab=repositories)
