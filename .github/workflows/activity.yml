@@ -31,7 +31,7 @@ jobs:
               streak=streak+1 if v else 0
               best=max(streak,best)
           svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" width="960" height="212">','<rect width="960" height="212" rx="16" fill="#0c1b32"/>']
-          for i,label in enumerate([f'{total} contributions',f'{active} active days',f'Best streak · {best} days']):
+          for i,label in enumerate([f'{total} contributions',f'{active} active days',f'Best streak · {best} day'+('s' if best!=1 else '')]):
               svg.append(f'<text x="{25+i*311}" y="38" fill="#dbebff" font-family="sans-serif" font-size="21">{label}</text>')
           path=[]
           for x,y,v in days:
