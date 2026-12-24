@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rishav1904/APIwatch">APIWatch</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Rishav1904/APIWatch">APIWatch</a> &nbsp; · &nbsp;
   <a href="https://github.com/Rishav1904/redis-compatible-in-memory-database">Java database</a> &nbsp; · &nbsp;
   <a href="https://intervai-51bp.onrender.com">Try IntervAI ↗</a>
 </p>
@@ -21,7 +21,7 @@ I like following a request through a system, from the bytes arriving over TCP to
 
 | Project | Engineering focus |
 | --- | --- |
-| **[APIWatch](https://github.com/Rishav1904/APIwatch)**<br>Node.js · MySQL · ChromaDB | **How do you turn repeated failures into one useful alert?** I grouped failed checks into incidents and used documentation and past outages to suggest likely causes. |
+| **[APIWatch](https://github.com/Rishav1904/APIWatch)**<br>Node.js · MySQL · ChromaDB | **How do you turn repeated failures into one useful alert?** I grouped failed checks into incidents and used documentation and past outages to suggest likely causes. |
 | **[Redis-compatible database](https://github.com/Rishav1904/redis-compatible-in-memory-database)**<br>Java · TCP · RESP | **What happens after a client sends `SET`?** I built a server that parses commands, handles concurrent clients and expires keys. |
 | **[IntervAI](https://github.com/Rishav1904/IntervAI)**<br>React · Node.js · Judge0 | **How do you enforce interview rules in a shared editor?** I worked on applying language restrictions when candidates run and submit code. |
 
