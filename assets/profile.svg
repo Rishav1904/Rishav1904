@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="258" viewBox="0 0 1000 258">
+<title>Rishav Agrawal — Backend systems and developer tools</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091528"/><stop offset="1" stop-color="#18345a"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.3" fill="#8fbffc" opacity=".22"/></pattern>
+</defs>
+<rect width="1000" height="258" rx="20" fill="url(#bg)"/>
+<rect x="532" width="462" height="258" fill="url(#grid)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="47" y="65" font-family="monospace" font-size="19" letter-spacing="3" fill="#62efd1">&gt;_ RISHAV1904</text>
+<text x="43" y="143" font-size="58" font-weight="bold" letter-spacing="-2" fill="#f6faff">Rishav Agrawal</text>
+<text x="47" y="197" font-size="24" fill="#c5dafa">Backend systems &amp; developer tools</text>
+</g>
+<g fill="none" stroke="#75baff" stroke-width="3"><path d="M560 129H662M780 129H811Q827 129 827 113V78Q827 62 843 62H882M780 129H811Q827 129 827 145V180Q827 196 843 196H882"/>
+<rect x="663" y="80" width="116" height="98" rx="18" fill="#0d203c"/>
+<path d="M701 112l-17 17 17 17m40-34 17 17-17 17m-13-42-14 50" stroke="#64efd4" stroke-linecap="round"/>
+<g fill="#62efd1" stroke="none"><circle cx="604" cy="129" r="6"/><circle cx="827" cy="94" r="6"/><circle cx="852" cy="196" r="6"/></g>
+<g fill="#102441" stroke="#62efd1"><path d="M881 42v40a32 10 0 0 0 64 0V42"/><ellipse cx="913" cy="42" rx="32" ry="10"/><path d="M881 62a32 10 0 0 0 64 0" fill="none"/></g>
+<rect x="878" y="167" width="72" height="58" rx="11" fill="#102441"/><path d="M888 197h11l8-16 10 31 9-20 4 5h10" stroke="#62efd1" stroke-linejoin="round"/></g></svg>
