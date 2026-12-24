@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rishav1904/APIWatch">APIWatch</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Rishav1904/redis-compatible-in-memory-database">Java database</a> &nbsp; · &nbsp;
-  <a href="https://intervai-51bp.onrender.com">Try IntervAI ↗</a>
+  <a href="https://rishav-agrawal.usefulguild9.chatgpt.site"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/rishav-agrawal2004/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/rishavagrawal1904/">LeetCode</a>
 </p>
 
 <p align="center">
@@ -17,13 +17,18 @@
 
 ## Selected projects
 
-I like following a request through a system, from the bytes arriving over TCP to the alert a developer sees when something breaks.
+I build developer tools and backend services. I’m especially interested in how systems behave when requests fail or several clients connect at once.
 
-| Project | Engineering focus |
+| Project | What to explore |
 | --- | --- |
-| **[APIWatch](https://github.com/Rishav1904/APIWatch)**<br>Node.js · MySQL · ChromaDB | **How do you turn repeated failures into one useful alert?** I grouped failed checks into incidents and used documentation and past outages to suggest likely causes. |
-| **[Redis-compatible database](https://github.com/Rishav1904/redis-compatible-in-memory-database)**<br>Java · TCP · RESP | **What happens after a client sends `SET`?** I built a server that parses commands, handles concurrent clients and expires keys. |
-| **[IntervAI](https://github.com/Rishav1904/IntervAI)**<br>React · Node.js · Judge0 | **How do you enforce interview rules in a shared editor?** I worked on applying language restrictions when candidates run and submit code. |
+| **[APIWatch](https://github.com/Rishav1904/APIWatch)**<br>Node.js · MySQL · ChromaDB | How repeated failures become a single incident, with past outages and documentation to guide diagnosis. [Demo walkthrough →](https://github.com/Rishav1904/APIWatch/blob/main/docs/DEMO.md) |
+| **[Redis-compatible database](https://github.com/Rishav1904/redis-compatible-in-memory-database)**<br>Java · TCP · RESP | I built a server that parses commands, handles concurrent clients and expires keys. [Try replication →](https://github.com/Rishav1904/redis-compatible-in-memory-database#test-replication) |
+| **[IntervAI](https://github.com/Rishav1904/IntervAI)**<br>React · Node.js · Judge0 | I worked on enforcing interviewers’ language choices when candidates run or submit code in a shared editor. [Try the interview platform →](https://intervai-51bp.onrender.com) |
+| **[NIE Men’s Hostel](https://github.com/Rishav1904/nie-hostel-management)**<br>React · Express · MongoDB | Students submit complaints and mess requests. Staff manage attendance, room assignments and invoices. |
+
+## Coding practice
+
+<a href="https://leetcode.com/u/rishavagrawal1904/"><img src="https://leetcard.jacoblin.cool/rishavagrawal1904?theme=dark&amp;radius=12" width="480" alt="View Rishav’s LeetCode statistics"></a>
 
 ## GitHub activity
 
