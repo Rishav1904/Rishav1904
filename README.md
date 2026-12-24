@@ -11,28 +11,24 @@
   <a href="https://intervai-51bp.onrender.com">Try IntervAI ↗</a>
 </p>
 
-## What I build
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,nodejs,express,react,mysql,mongodb,docker,git&amp;perline=9" alt="Java, JavaScript, Node.js, Express, React, MySQL, MongoDB, Docker and Git">
+</p>
 
-I like following a request all the way through a system, from the bytes arriving over TCP to the alert a developer sees when something breaks.
+## Selected projects
 
-### [APIWatch](https://github.com/Rishav1904/APIwatch)  ·  API monitoring
+I like following a request through a system, from the bytes arriving over TCP to the alert a developer sees when something breaks.
 
-**How do you turn dozens of failed checks into one useful alert?** I built APIWatch to group related failures into incidents and pull in relevant documentation and past incidents to suggest likely causes.
+| Project | Engineering focus |
+| --- | --- |
+| **[APIWatch](https://github.com/Rishav1904/APIwatch)**<br>Node.js · MySQL · ChromaDB | **How do you turn repeated failures into one useful alert?** I grouped failed checks into incidents and used documentation and past outages to suggest likely causes. |
+| **[Redis-compatible database](https://github.com/Rishav1904/redis-compatible-in-memory-database)**<br>Java · TCP · RESP | **What happens after a client sends `SET`?** I built a server that parses commands, handles concurrent clients and expires keys. |
+| **[IntervAI](https://github.com/Rishav1904/IntervAI)**<br>React · Node.js · Judge0 | **How do you enforce interview rules in a shared editor?** I worked on applying language restrictions when candidates run and submit code. |
 
-`Node.js` `MySQL` `ChromaDB` `LangChain.js` `React`
+## GitHub activity
 
-### [Redis-compatible database](https://github.com/Rishav1904/redis-compatible-in-memory-database)  ·  Systems programming
+[![Contribution calendar with a moving trail through active days](https://raw.githubusercontent.com/Rishav1904/Rishav1904/activity/activity.svg)](https://github.com/Rishav1904/Rishav1904/actions/workflows/activity.yml)
 
-**What happens after a client sends `SET`?** I built a server from scratch in Java that parses Redis commands over TCP, serves multiple clients concurrently and removes expired keys.
+<sub>Last 52 calendar weeks · Updated daily by GitHub Actions</sub>
 
-`Java` `TCP sockets` `RESP` `Multithreading`
-
-### [IntervAI](https://github.com/Rishav1904/IntervAI)  ·  Collaborative coding
-
-**How do you enforce interview rules in a shared editor?** Our team built a real-time coding platform. I worked on carrying the interviewer's language choices through to server-side checks when candidates run or submit code.
-
-`React` `Node.js` `MongoDB` `Judge0`
-
----
-
-[Explore all my repositories →](https://github.com/Rishav1904?tab=repositories)
+[Browse all repositories →](https://github.com/Rishav1904?tab=repositories)
