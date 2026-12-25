@@ -17,10 +17,11 @@
 
 ## Selected projects
 
-I build developer tools and backend services. I’m especially interested in how systems behave when requests fail or several clients connect at once.
+I build Java backend systems and developer tools. I’m interested in financial software and distributed systems, especially how services preserve ordering and recover after failures.
 
 | Project | What to explore |
 | --- | --- |
+| **[TradeCore](https://github.com/Rishav1904/TradeCore)**<br>Java 21 · JUnit · JMH | A simulated stock exchange with price-time priority and crash recovery. A repeated in-memory lookup took **0.607 µs median** with 100,000 initial bids. [Design](https://github.com/Rishav1904/TradeCore/blob/main/docs/ARCHITECTURE.md) · [Measurements](https://github.com/Rishav1904/TradeCore/blob/main/docs/BENCHMARKS.md) · [Try it online](https://codespaces.new/Rishav1904/TradeCore) |
 | **[APIWatch](https://github.com/Rishav1904/APIWatch)**<br>Node.js · MySQL · ChromaDB | How repeated failures become a single incident, with past outages and documentation to guide diagnosis. [Demo walkthrough →](https://github.com/Rishav1904/APIWatch/blob/main/docs/DEMO.md) |
 | **[Redis-compatible database](https://github.com/Rishav1904/redis-compatible-in-memory-database)**<br>Java · TCP · RESP | I built a server that parses commands, handles concurrent clients and expires keys. [Try replication →](https://github.com/Rishav1904/redis-compatible-in-memory-database#test-replication) |
 | **[IntervAI](https://github.com/Rishav1904/IntervAI)**<br>React · Node.js · Judge0 | I worked on enforcing interviewers’ language choices when candidates run or submit code in a shared editor. [Try the interview platform →](https://intervai-51bp.onrender.com) |
